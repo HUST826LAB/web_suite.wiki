@@ -3,6 +3,31 @@ Welcome to the web_suite wiki!
 ### t_user表
 | 字段| 类型 | 长度 |备注|
 | :-: |:---:| :--:|:---:|
-| | | | |
-| | | | |
-| | | | |
+|user_id|int|11|ID|
+|username|varchar|20|用户名|
+|uname|varchar|20|昵称|
+|ip|varchar|128|IP|
+|device|varchar|40|设备名|
+|sex|tinint|1|性别|
+|star|tinint|2|星座|
+|constellation|tinint|2|血型|
+|address|varchar|100|联系方式|
+|score|int|10|成绩|
+|gold|int|10|金币|
+|group|varchar|20|组别|
+|star_a|tinint|4|六芒星A|
+|star_b|tinint|4|六芒星B|
+|star_c|tinint|4|六芒星C|
+|star_d|tinint|4|六芒星D|
+|star_e|tinint|4|六芒星E|
+|star_f|tinint|4|六芒星F|
+|create_time|datetime|4|申请时间|
+|approve_time|datetime|4|审批时间|
+|status|tinint|4|权限状态|
+|approver|int|11|审批人|
+|ex_a|varchar|255|备注0|
+|ex_b|varchar|255|备注1|
+|ex_c|varchar|255|备注2|
+|ex_d|varchar|255|备注3|
+|ex_e|varchar|255|备注4|
+
