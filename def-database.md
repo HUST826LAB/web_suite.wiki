@@ -25,11 +25,6 @@ Welcome to the web_suite wiki!
 |approve_time|datetime|4|审批时间|
 |status|tinint|4|权限状态|
 |approver|int|11|审批人|
-|ex_a|varchar|255|备注0|
-|ex_b|varchar|255|备注1|
-|ex_c|varchar|255|备注2|
-|ex_d|varchar|255|备注3|
-|ex_e|varchar|255|备注4|
 ### sql
 <pre>
 CREATE TABLE `t_user` (
@@ -43,8 +38,8 @@ CREATE TABLE `t_user` (
   `blood` tinyint(2) DEFAULT '0' COMMENT '血型',
   `address` varchar(100) COLLATE utf8mb4_bin DEFAULT NULL COMMENT '联系方式',
   `score` int(10) DEFAULT '0' COMMENT '分数',
-  `gold` int(10) DEFAULT '0',
-  `group` varchar(20) COLLATE utf8mb4_bin DEFAULT '',
+  `gold` int(10) DEFAULT '0' COMMENT '金币',
+  `group` varchar(20) COLLATE utf8mb4_bin DEFAULT '' COMMENT '组别',
   `star_a` tinyint(4) DEFAULT '0',
   `star_b` tinyint(4) DEFAULT '0',
   `star_c` tinyint(4) DEFAULT '0',
@@ -55,11 +50,6 @@ CREATE TABLE `t_user` (
   `approve_time` datetime DEFAULT NULL COMMENT '审批时间',
   `status` tinyint(4) DEFAULT NULL COMMENT '权限状态',
   `approver` int(11) DEFAULT NULL COMMENT '审批人',
-  `ex_a` varchar(255) COLLATE utf8mb4_bin DEFAULT NULL,
-  `ex_b` varchar(255) COLLATE utf8mb4_bin DEFAULT NULL,
-  `ex_c` varchar(255) COLLATE utf8mb4_bin DEFAULT NULL,
-  `ex_d` varchar(255) COLLATE utf8mb4_bin DEFAULT NULL,
-  `ex_e` varchar(255) COLLATE utf8mb4_bin DEFAULT NULL,
   PRIMARY KEY (`user_id`),
   UNIQUE KEY `gold_idx` (`gold`) USING BTREE,
   UNIQUE KEY `score_idx` (`score`) USING BTREE,
