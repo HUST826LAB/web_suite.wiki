@@ -1,6 +1,23 @@
 # 数据库定义
 ### t_res表
-
+| 字段| 类型 | 长度 |备注|
+| :-: |:---:| :--:|:---:|
+|res_id|int|11|ID|
+|user_id|int|11|外键关联t_user|
+|coordinate|text||坐标点集|
+|ip|varchar|128|IP|
+|device|varchar|40|设备名|
+|sex|tinint|1|性别|
+|star|tinint|2|星座|
+|constellation|tinint|2|血型|
+|address|varchar|100|联系方式|
+|score|int|10|成绩|
+|gold|int|10|金币|
+|group|varchar|20|组别|
+|create_time|datetime||录入时间|
+|referee|int|11|推荐人|
+|deviation|varchar|3|偏离度|
+|time_len|int|8|画圈所用时间|
 ### sql
 <pre>
 CREATE TABLE `t_res` (
