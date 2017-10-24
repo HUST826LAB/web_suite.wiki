@@ -56,3 +56,24 @@ CREATE TABLE `t_user` (
   FULLTEXT KEY `group_idx` (`group`)
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 </pre>
+
+### t_res
+
+### sql
+<pre>
+CREATE TABLE `t_res` (
+	`res_id` INT (11) NOT NULL AUTO_INCREMENT,
+	`user_id` INT (11) NULL,
+	`coordinate` text NULL COMMENT '坐标点集',
+	`ip` VARCHAR (128) COLLATE utf8mb4_bin DEFAULT '' COMMENT 'ip地址',
+	`device` VARCHAR (40) COLLATE utf8mb4_bin DEFAULT '' COMMENT '设备名',
+	`sex` TINYINT (1) DEFAULT '0' COMMENT '性别：0男，1女',
+	`constellation` TINYINT (2) DEFAULT '0' COMMENT '星座',
+	`blood` TINYINT (2) DEFAULT '0' COMMENT '血型',
+	`address` VARCHAR (100) COLLATE utf8mb4_bin DEFAULT NULL COMMENT '联系方式',
+	`score` INT (10) DEFAULT '0' COMMENT '分数',
+	`gold` INT (10) DEFAULT '0' COMMENT '金币',
+	`group` VARCHAR (20) COLLATE utf8mb4_bin DEFAULT '' COMMENT '组别',
+	PRIMARY KEY (`res_id`)
+) ENGINE = INNODB AUTO_INCREMENT = 2 DEFAULT CHARSET = utf8mb4 COLLATE = utf8mb4_bin;
+</pre>
