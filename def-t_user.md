@@ -9,8 +9,8 @@ Welcome to the web_suite wiki!
 |ip|varchar|128|IP|
 |device|varchar|40|设备名|
 |sex|tinint|1|性别|
-|star|tinint|2|星座|
-|constellation|tinint|2|血型|
+|constellation|tinint|2|星座|
+|blood|tinint|2|血型|
 |address|varchar|100|联系方式|
 |score|int|10|成绩|
 |gold|int|10|金币|
