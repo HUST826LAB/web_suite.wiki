@@ -37,6 +37,8 @@ CREATE TABLE `t_res` (
   `referee` int(11) DEFAULT NULL COMMENT '推荐人',
   `deviation` varchar(3) COLLATE utf8mb4_bin DEFAULT NULL COMMENT '偏离度',
   `time_len` int(8) DEFAULT NULL COMMENT '画圈所用时间',
-  PRIMARY KEY (`res_id`)
+  PRIMARY KEY (`res_id`),
+  UNIQUE KEY `idx_userid` (`user_id`) USING BTREE,
+  FULLTEXT KEY `idx_group` (`group`)
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 </pre>
