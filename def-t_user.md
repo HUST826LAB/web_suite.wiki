@@ -23,7 +23,7 @@ Welcome to the web_suite wiki!
 |star_f|tinint|4|六芒星F|
 |create_time|datetime|4|申请时间|
 |approve_time|datetime|4|审批时间|
-|status|tinint|4|权限状态|
+|status|tinint|4|权限状态,0未审批，1普通成员,2管理人员|
 |approver|int|11|审批人|
 ### sql
 <pre>
