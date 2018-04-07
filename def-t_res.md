@@ -11,13 +11,13 @@
 |constellation|tinint|2|星座|
 |blood|tinint|2|血型|
 |address|varchar|100|联系方式|
-|score|int|10|成绩|
-|gold|int|10|金币|
+|score|int|11|成绩|
+|gold|int|11|金币|
 |group|varchar|20|组别|
 |create_time|datetime||录入时间|
 |referee|int|11|推荐人|
 |deviation|varchar|3|偏离度|
-|time_len|int|8|画圈所用时间|
+|time_len|int|11|画圈所用时间|
 ### sql
 <pre>
 CREATE TABLE `t_res` (
