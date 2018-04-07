@@ -12,8 +12,8 @@ Welcome to the web_suite wiki!
 |constellation|tinint|2|星座|
 |blood|tinint|2|血型|
 |address|varchar|100|联系方式|
-|score|int|10|成绩|
-|gold|int|10|金币|
+|score|int|11|成绩|
+|gold|int|11|金币|
 |group|varchar|20|组别|
 |star_a|tinint|4|六芒星A|
 |star_b|tinint|4|六芒星B|
